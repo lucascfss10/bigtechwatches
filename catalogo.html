@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo | Big Tech Watches</title>
+    <link rel="stylesheet" href="catalogo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header-main">
+        <div class="header-container">
+            <div class="logo-box">
+                <span class="logo-text">BIG TECH</span>
+                <span class="logo-subtext">watches</span>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <div class="search-bar">
+                <input type="text" id="inputBusca" placeholder="Pesquisar modelo...">
+                <i class="fas fa-search"></i>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-layout">
+        <aside class="sidebar">
+            <h2 class="sidebar-title">FILTROS</h2>
+            <div class="filter-group">
+                <span class="filter-label">Faixa de Preço</span>
+                <ul class="filter-list">
+                    <li onclick="filtrarPreco(0, 9000)">Todos os preços</li>
+                    <li onclick="filtrarPreco(79.99, 129.99)">R$ 79,99 - R$ 129,99</li>
+                    <li onclick="filtrarPreco(130, 199.99)">R$ 130,00 - R$ 199.99</li>
+                    <li onclick="filtrarPreco(200, 1000)">Acima de R$ 200,00</li>
+                </ul>
+            </div>
+        </aside>
+
+        <section class="products-grid" id="gridProdutos">
+            <div class="card" data-nome="g-shock ga-2100" data-preco="159.99">
+                <div class="promo-badge">ECONOMIZE R$ 20,00</div>
+                <a href="GA-2100.html">
+                    <div class="product-img"><img src="img/ga2100branco.jpg" alt="GA-2100"></div>
+                    <div class="product-info">
+                        <h3>G-SHOCK GA-2100</h3>
+                        <p class="price-old">R$ 179,99</p>
+                        <p class="price-current">R$ 159,99</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="card" data-nome="patek philippe cubitus" data-preco="159.99">
+                <div class="promo-badge">ECONOMIZE R$ 20,00</div>
+                <a href="DW-5600.html">
+                    <div class="product-img"><img src="img/dwpreto.jpg" alt="DW-5600"></div>
+                    <div class="product-info">
+                        <h3>G-SHOCK DW-5600</h3>
+                        <p class="price-old">R$ 179,99</p>
+                        <p class="price-current">R$ 159,99</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="card" data-nome="g-shock gbd-200" data-preco="159.99">
+                <div class="promo-badge">ECONOMIZE R$ 20,00</div>
+                <a href="GBD-200.html">
+                    <div class="product-img"><img src="img/gbdbranco.jpg" alt="GBD-200"></div>
+                    <div class="product-info">
+                        <h3>G-SHOCK GBD-200</h3>
+                        <p class="price-old">R$ 179,99</p>
+                        <p class="price-current">R$ 159,99</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="card" data-nome="g-shock mtg" data-preco="159.99">
+                <div class="promo-badge">ECONOMIZE R$ 20,00</div>
+                <a href="MTG.html">
+                    <div class="product-img"><img src="img/mtgprata.jpg" alt="G-SHOCK MTG"></div>
+                    <div class="product-info">
+                        <h3>G-SHOCK MTG</h3>
+                        <p class="price-old">R$ 179,99</p>
+                        <p class="price-current">R$ 159,99</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="card" data-nome="-shock ga-2300" data-preco="159.99">
+                <div class="promo-badge">ECONOMIZE R$ 20,00</div>
+                <a href="GA-2300.html">
+                    <div class="product-img"><img src="img/ga2300preto.jpg" alt="GA-2300"></div>
+                    <div class="product-info">
+                        <h3>G-SHOCK GA-2300</h3>
+                        <p class="price-old">R$ 179,99</p>
+                        <p class="price-current">R$ 159,99</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="card" data-nome="bulgari batman" data-preco="299.99">
+                <div class="promo-badge">ECONOMIZE R$ 50,00</div>
+                <a href="BULGARI-BATMAN.HTML">
+                    <div class="product-img"><img src="img/bulgaribatman1.jpg" alt="bulgari batman"></div>
+                    <div class="product-info">
+                        <h3>BVLGARI BATMAN</h3>
+                        <p class="price-old">R$ 349,99</p>
+                        <p class="price-current">R$ 299,99</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="card" data-nome="bulgari batman" data-preco="239.99">
+                <div class="promo-badge">ECONOMIZE R$ 50,00</div>
+                <a href="PATEK.HTML">
+                    <div class="product-img"><img src="img/patekpreto.jpg" alt="bulgari batman"></div>
+                    <div class="product-info">
+                        <h3>PATEK PHILIPPE</h3>
+                        <p class="price-old">R$ 289,99</p>
+                        <p class="price-current">R$ 239,99</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="card" data-nome="bulgari batman" data-preco="199.99">
+                <div class="promo-badge">ECONOMIZE R$ 20,00</div>
+                <a href="EMPORIO-ARMANI.HTML">
+                    <div class="product-img"><img src="img/armanibranco.jpg" alt="bulgari batman"></div>
+                    <div class="product-info">
+                        <h3>EMPÓRIO ARMANI AR2434</h3>
+                        <p class="price-old">R$ 219,99</p>
+                        <p class="price-current">R$ 199,99</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="card" data-nome="bulgari batman" data-preco="99.99">
+                <div class="promo-badge">ECONOMIZE R$ 20,00</div>
+                <a href="CASIO-VINTAGE-A138.HTML">
+                    <div class="product-img"><img src="img/casiorosa.jpg" alt="bulgari batman"></div>
+                    <div class="product-info">
+                        <h3>CASIO VINTAGE A138 - UNISSEX</h3>
+                        <p class="price-old">R$ 119,99</p>
+                        <p class="price-current">R$ 99,99</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-main" id="contato">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo-box">
+                    <span class="logo-text">BIG TECH</span>
+                    <span class="logo-subtext">watches</span>
+                </div>
+                <p>A resistência lendária unida ao design de luxo. Encontre o relógio perfeito para a sua jornada.</p>
+                <p class="copyright">© 2025 BIG TECH Watches. Todos os direitos reservados.</p>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contato</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Av. Exemplo, 123 - Campo Grande, RJ</p>
+                <p><i class="fas fa-phone"></i> (21) 99999-9999</p>
+                <p><i class="fas fa-envelope"></i> bigtechwatches@gmail.com</p>
+            </div>
+
+            <div class="footer-social">
+                <h4>Redes Sociais</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="catalogo.js"></script>
+</body>
+
+</html>

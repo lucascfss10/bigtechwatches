@@ -1,0 +1,370 @@
+/* =========================================
+   IMPORTAÇÃO E RESET
+   ========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap');
+
+:root {
+    /* Cores do Panfleto */
+    --gold-gradient: linear-gradient(135deg, #F9D976 0%, #E2B04A 40%, #C59235 60%, #8B6914 100%);
+    --gold-vibrant: #E2B04A;
+    --black-pure: #000000;
+    --black-soft: #0a0a0a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background: var(--black-pure);
+    /* Fundo preto para combinar com o panfleto */
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* =========================================
+   HEADER (CABEÇALHO)
+   ========================================= */
+.header-main {
+    background: var(--black-pure);
+    padding: 15px 0;
+    border-bottom: 2px solid var(--gold-vibrant);
+    /* Borda em dourado */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo-text {
+    background: var(--gold-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 900;
+    font-size: 22px;
+    display: block;
+    line-height: 1;
+}
+
+.logo-subtext {
+    color: var(--gold-vibrant);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.nav-menu a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: var(--gold-vibrant);
+}
+
+/* =========================================
+   LAYOUT DO PRODUTO (ÁREA PRINCIPAL)
+   ========================================= */
+.produto-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    display: flex;
+    gap: 50px;
+    padding: 0 20px;
+}
+
+.produto-galeria {
+    flex: 1.2;
+}
+
+.foto-principal img {
+    width: 100%;
+    border-radius: 4px;
+    box-shadow: 0 5px 25px rgba(226, 176, 74, 0.2);
+    /* Sombra com brilho dourado leve */
+    border: 1px solid rgba(226, 176, 74, 0.1);
+}
+
+.produto-detalhes {
+    flex: 1;
+}
+
+.breadcrumb {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+.titulo-produto {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.preco-produto {
+    font-size: 32px;
+    /* Aumentado para destaque */
+    font-weight: 800;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #222;
+    padding-bottom: 15px;
+    background: var(--gold-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* SELETOR DE CORES */
+.seletor-cores p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.grid-cores {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.dot {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid #333;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.dot.active {
+    border-color: var(--gold-vibrant);
+    transform: scale(1.15);
+    box-shadow: 0 0 10px rgba(226, 176, 74, 0.4);
+}
+
+/* BOTÕES DE AÇÃO */
+.botoes-acao {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.btn-comprar {
+    text-align: center;
+    padding: 18px;
+    border-radius: 50px;
+    /* Mais arredondado como no panfleto */
+    font-weight: 800;
+    text-decoration: none;
+    transition: 0.3s;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.btn-comprar.pix {
+    background: var(--gold-gradient);
+    color: #000;
+    border: none;
+}
+
+.btn-comprar.pix:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 20px rgba(226, 176, 74, 0.5);
+}
+
+.btn-comprar.wpp {
+    background: #25D366;
+    color: #fff;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-comprar.wpp:hover {
+    background: #1ebd5b;
+    transform: scale(1.02);
+}
+
+.prazo-envio {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #888;
+    font-weight: 700;
+}
+
+/* =========================================
+   SEÇÃO DE 3 RETÂNGULOS (INFO EXTRA)
+   ========================================= */
+.info-extra-container {
+    padding: 60px 20px;
+    background: var(--black-soft);
+    border-top: 1px solid #111;
+}
+
+.info-extra-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.info-card {
+    background: var(--black-pure);
+    padding: 40px 30px;
+    border-radius: 8px;
+    border: 1px solid #222;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold-vibrant);
+}
+
+.destaque-ouro {
+    background: var(--black-pure);
+    color: #fff;
+    border-color: var(--gold-vibrant);
+    box-shadow: 0 0 15px rgba(226, 176, 74, 0.1);
+}
+
+.card-icon {
+    font-size: 32px;
+    color: var(--gold-vibrant);
+    margin-bottom: 20px;
+}
+
+.info-card h3 {
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    color: var(--gold-vibrant);
+}
+
+.info-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #bbb;
+}
+
+.destaque-ouro p {
+    color: #bbb;
+}
+
+.info-card ul {
+    list-style: none;
+    text-align: left;
+    display: inline-block;
+}
+
+.info-card ul li {
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: #fff;
+}
+
+.info-card ul li strong {
+    color: var(--gold-vibrant);
+}
+
+/* =========================================
+   FOOTER (RODAPÉ)
+   ========================================= */
+.footer-main {
+    background: var(--black-pure);
+    color: #fff;
+    padding: 60px 20px 30px;
+    border-top: 3px solid var(--gold-vibrant);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+.footer-brand p {
+    font-size: 14px;
+    color: #888;
+    margin: 15px 0;
+}
+
+.copyright {
+    font-size: 12px;
+    color: #444;
+}
+
+.footer-contact h4,
+.footer-social h4 {
+    color: var(--gold-vibrant);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.footer-contact p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #bbb;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: var(--gold-vibrant);
+}
+
+/* =========================================
+   RESPONSIVIDADE (MOBILE)
+   ========================================= */
+@media (max-width: 768px) {
+    .produto-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-menu a {
+        margin: 0 10px;
+    }
+
+    .info-extra-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
